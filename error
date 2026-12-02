@@ -1,0 +1,393 @@
+Executing tasks: [:app:assembleDebug] in project C:\Users\Administrator\Downloads\My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2\My_Worth_V9_6_Source
+
+Calculating task graph as configuration cache cannot be reused because the set of Gradle properties has changed: 'android.injected.build.abi', 'android.injected.build.api', and 'android.injected.enableStableIds' were removed.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:generateDebugRFile UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:processDebugMainManifest FROM-CACHE
+> Task :app:processDebugManifest FROM-CACHE
+> Task :app:processDebugManifestForPackage FROM-CACHE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:processDebugResources FROM-CACHE
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1964:13 Unresolved reference 'found'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1967:38 Unresolved reference 'found'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1983:26 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1984:9 Unresolved reference 'openTransactionFromQr'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1987:29 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1989:9 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1992:34 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1992:34 Argument type mismatch: actual type is 'R? (of fun <T : Closeable?, R> T.use)', but 'K? (of fun <K> ELVIS_CALL)' was expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1992:87 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1992:91 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1993:28 Argument type mismatch: actual type is 'Nothing', but 'K (of fun <K> ELVIS_CALL)' was expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1994:50 Function invocation 'width(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1994:65 Function invocation 'height(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1995:28 Unresolved reference 'getPixels'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1995:56 Function invocation 'width(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1995:76 Function invocation 'width(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1995:90 Function invocation 'height(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1996:60 Function invocation 'width(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:1996:74 Function invocation 'height(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2004:33 Unresolved reference 'openTransactionFromQr'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2005:45 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2010:9 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2011:31 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2011:68 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2011:68 Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T> T.apply(block: T.() -> Unit): T
+    [R|Contract description]
+     <
+        CallsInPlace(block, EXACTLY_ONCE)
+    >
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2011:74 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2011:76 Unresolved reference 'mkdirs'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2014:57 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2014:76 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2020:13 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2021:11 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2021:11 Not enough information to infer type argument for 'T'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2022:28 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2028:57 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2029:24 Unresolved reference 'receiptContext'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2032:23 Unresolved reference 'txs'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2032:36 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2033:33 Unresolved reference 'typeFilter'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2035:30 Unresolved reference 'accountId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2036:23 Unresolved reference 'transactionType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2036:42 Unresolved reference 'typeFilter'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2038:29 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2039:15 Unresolved reference 'title'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2039:30 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2040:15 Unresolved reference 'note'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2040:29 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2041:15 Unresolved reference 'amount'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2041:42 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2044:44 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2044:85 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2045:45 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2045:87 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2047:80 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:19 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:20 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:42 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:44 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:55 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:57 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2049:57 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2050:24 Unresolved reference 'pendingQrTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2051:22 Unresolved label.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2053:48 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2054:22 Unresolved label.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2059:30 Unresolved reference 'dateMillis'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2061:48 Unresolved reference 'entries'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2062:26 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2063:26 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2066:15 Unresolved reference 'indexOfFirst'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2066:30 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2071:13 Unresolved reference 'activityListState'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2073:13 Unresolved reference 'highlightedTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2076:9 Unresolved reference 'pendingQrTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2079:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2079:15 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2080:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2080:15 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2080:17 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2080:34 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:18 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:20 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:28 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:29 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:40 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:41 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:42 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:43 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:50 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:51 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:52 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:67 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:68 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2081:69 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:24 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:26 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:39 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:40 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:47 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:49 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:51 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:52 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:54 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2082:55 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:29 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:31 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:42 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:43 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:51 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:52 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:54 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:55 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2083:57 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2084:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2084:7 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2084:7 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2085:9 Unresolved reference 'item'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2086:13 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2095:44 Function invocation 'size(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2095:68 Function invocation 'size(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2102:29 Unresolved reference 'presetType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2103:29 Unresolved reference 'showAddDialog'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2141:29 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2142:39 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2142:53 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2144:37 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2146:29 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2147:29 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2147:52 Unresolved reference 'searchQuery'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2162:40 Unresolved reference 'typeFilter'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2163:41 Unresolved reference 'typeFilter'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2181:67 Unresolved reference 'hideBalances'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2191:68 Unresolved reference 'hideBalances'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2199:13 Unresolved reference 'item'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2200:17 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2203:43 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2203:85 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2217:43 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2217:43 Function 'component1()' is ambiguous for this expression: 
+fun <T> Array<out T>.component1(): T
+fun ByteArray.component1(): Byte
+fun ShortArray.component1(): Short
+fun IntArray.component1(): Int
+fun LongArray.component1(): Long
+fun FloatArray.component1(): Float
+fun DoubleArray.component1(): Double
+fun BooleanArray.component1(): Boolean
+fun CharArray.component1(): Char
+fun <T> List<T>.component1(): T
+fun <K, V> Map.Entry<K, V>.component1(): K
+fun UIntArray.component1(): UInt
+fun ULongArray.component1(): ULong
+fun UByteArray.component1(): UByte
+fun UShortArray.component1(): UShort.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2217:43 Function 'component2()' is ambiguous for this expression: 
+fun <T> Array<out T>.component2(): T
+fun ByteArray.component2(): Byte
+fun ShortArray.component2(): Short
+fun IntArray.component2(): Int
+fun LongArray.component2(): Long
+fun FloatArray.component2(): Float
+fun DoubleArray.component2(): Double
+fun BooleanArray.component2(): Boolean
+fun CharArray.component2(): Char
+fun <T> List<T>.component2(): T
+fun <K, V> Map.Entry<K, V>.component2(): V
+fun UIntArray.component2(): UInt
+fun ULongArray.component2(): ULong
+fun UByteArray.component2(): UByte
+fun UShortArray.component2(): UShort.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2218:17 Unresolved reference 'item'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2219:21 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2225:41 Function invocation 'size(...)' expected.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2228:17 Unresolved reference 'items'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2228:55 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2228:68 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2229:34 Unresolved reference 'accounts'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2229:57 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2229:68 Unresolved reference 'accountId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2230:34 Unresolved reference 'accounts'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2230:57 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2230:68 Unresolved reference 'destinationAccountId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2231:36 Unresolved reference 'cats'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2231:55 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2231:66 Unresolved reference 'categoryId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2231:80 Unresolved reference 'name'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2232:39 Unresolved reference 'splits'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2232:55 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2232:77 Unresolved reference 'id'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2233:42 Unresolved reference 'transactionType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2238:21 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2241:47 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2242:52 Unresolved reference 'id'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2242:58 Unresolved reference 'highlightedTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2243:47 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2245:47 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2249:43 Unresolved reference 'id'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2249:49 Unresolved reference 'highlightedTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2250:43 Unresolved reference 'id'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2250:49 Unresolved reference 'highlightedTransactionId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2251:47 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2253:47 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2256:50 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2270:72 Unresolved reference 'logoKey'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2283:48 Unresolved reference 'title'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2285:51 Unresolved reference 'transactionType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2285:93 Unresolved reference 'name'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2285:124 Unresolved reference 'name'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2286:55 Unresolved reference 'transactionType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2286:84 Unresolved reference 'name'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2295:63 Unresolved reference 'amount'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2295:78 Unresolved reference 'hideBalances'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2311:39 Unresolved reference 'transactionType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2317:51 Cannot infer type for this parameter. Specify it explicitly.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2318:53 Unresolved reference 'cats'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2318:72 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2318:87 Unresolved reference 'categoryId'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2318:101 Unresolved reference 'name'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2319:33 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2320:78 Unresolved reference 'amount'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2320:93 Unresolved reference 'hideBalances'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2321:59 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2322:59 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2325:35 Unresolved reference 'note'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2326:49 Unresolved reference 'note'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2329:56 Unresolved reference 'openReceipt'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2334:56 Unresolved reference 'transactionToEdit'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2339:56 Unresolved reference 'transactionToDelete'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:22 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:24 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:28 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:28 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:28 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:30 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2352:39 Syntax error: Unexpected tokens (use ';' to separate expressions on the same line).
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2353:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2354:24 Unresolved reference 'accounts'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2355:20 Unresolved reference 'cats'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2356:27 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2357:33 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2358:30 Unresolved reference 'splits'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2358:46 Unresolved reference 'it'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2358:66 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2359:23 Unresolved reference 'transactionToEdit'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2361:17 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2362:21 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2362:43 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2367:21 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2367:41 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2368:52 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2369:72 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2372:17 Unresolved reference 'transactionToEdit'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:24 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:26 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:30 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:30 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:30 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:32 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2377:41 Syntax error: Unexpected tokens (use ';' to separate expressions on the same line).
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2378:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2379:34 Unresolved reference 'transactionToDelete'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2381:30 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2381:63 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2384:21 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2385:25 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2385:45 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2386:25 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2386:51 Unresolved reference 'existing'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2388:21 Unresolved reference 'transactionToDelete'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2391:54 Unresolved reference 'transactionToDelete'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:8 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:22 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:24 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:24 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2395:24 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2396:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2397:24 Unresolved reference 'accounts'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2398:20 Unresolved reference 'cats'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2399:27 Unresolved reference 'presetType'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2401:17 Unresolved reference 'showAddDialog'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2402:17 Unresolved reference 'onClearQuickAction'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2405:17 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2406:32 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2419:25 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2426:17 Unresolved reference 'showAddDialog'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2427:17 Unresolved reference 'onClearQuickAction'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:8 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:27 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:29 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:29 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2432:29 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2433:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2434:20 Unresolved reference 'cats'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2435:23 Unresolved reference 'showCategoryDialog'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2437:17 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2438:21 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2442:17 Unresolved reference 'scope'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2443:21 Unresolved reference 'dao'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:18 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:20 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:24 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:24 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:24 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:26 Unresolved reference 'bitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2449:33 Syntax error: Unexpected tokens (use ';' to separate expressions on the same line).
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2450:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2451:34 Unresolved reference 'receiptBitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2459:34 Unresolved reference 'bitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2466:49 Unresolved reference 'bitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2474:56 Unresolved reference 'bitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2475:44 Unresolved reference 'receiptBitmap'.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:5 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:8 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:9 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:20 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:22 Syntax error: Expecting a top level declaration.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:22 Functions which invoke @Composable functions must be marked with the @Composable annotation
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2480:22 Function declaration must have a name.
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2481:9 @Composable invocations can only happen from the context of a @Composable function
+e: file:///C:/Users/Administrator/Downloads/My_Worth_Raqamly_Phase10_QR_Scanner_Gallery_Fix2/My_Worth_V9_6_Source/app/src/main/java/com/jfinance/manager/MainActivity.kt:2488:1 Syntax error: Expecting a top level declaration.
+
+> Task :app:compileDebugKotlin FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 2m 6s
+32 actionable tasks: 2 executed, 4 from cache, 26 up-to-date
+Configuration cache entry stored.
